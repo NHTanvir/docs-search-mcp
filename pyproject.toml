@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docs-search-mcp"
+version = "0.1.0"
+description = "Documentation MCP server: lets Claude and other AI assistants search Markdown docs offline, read sections and find broken links. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["mcp", "mcp-server", "markdown", "documentation", "search", "bm25"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/NHTanvir/docs-search-mcp"
+
+[project.scripts]
+docs-search-mcp = "docs_search_mcp.server:main"
+
+[tool.setuptools]
+packages = ["docs_search_mcp", "docs_search_mcp.tools"]
